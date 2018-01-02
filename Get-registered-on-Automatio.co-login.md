@@ -1,0 +1,1 @@
+After you installed chrome extension, go to [Automatio.co](https://automatio.co) and create your account.
