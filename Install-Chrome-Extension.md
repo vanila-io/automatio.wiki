@@ -1,0 +1,1 @@
+To install Automatio Chrome Extension, go to [this link](https://automatio.co).
