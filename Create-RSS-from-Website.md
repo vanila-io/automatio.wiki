@@ -1,4 +1,4 @@
-With Automatio, you can create RSS from any theoretically any website.
+With Automatio, you can create RSS theoretically from any website.
 
 So open Automatio Chrome Extension, and create selectors for the elements/data you want to pull.
 
