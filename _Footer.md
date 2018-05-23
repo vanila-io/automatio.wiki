@@ -1,1 +1,1 @@
-**Web | Twitter | Facebook Group | Product Hunt**
+**[Web](https://automatio.co) | [Twitter](https://twitter.com/automatio_co) | [Facebook](https://www.facebook.com/automatio.co) | [Product Hunt](https://www.producthunt.com/upcoming/automatio)**
